@@ -1,0 +1,7 @@
+<svg viewBox="0 0 800 260" xmlns="http://www.w3.org/2000/svg">
+  <polyline points="20,30 92,195 164,30" fill="none" stroke="#EAF2F8" stroke-width="28" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="92" cy="195" r="11" fill="#12A594"/>
+  <text x="210" y="118" font-family="Helvetica Neue, Arial, sans-serif" font-size="56" font-weight="700" letter-spacing="3" fill="#EAF2F8">VIVOFORT</text>
+  <text x="210" y="150" font-family="Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="10" fill="#12A594">HEALTHCARE</text>
+  <text x="210" y="178" font-family="Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="500" letter-spacing="2" fill="#8FA3B3">COMMAND AND CARE — UNIFIED</text>
+</svg>
